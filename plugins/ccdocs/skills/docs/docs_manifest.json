@@ -1419,8 +1419,8 @@
     }
   },
   "fetch_metadata": {
-    "last_fetch_completed": "2026-12-31T04:57:47.297981",
-    "fetch_duration_seconds": 127.489587,
+    "last_fetch_completed": "2026-12-31T13:53:47.828790",
+    "fetch_duration_seconds": 124.536415,
     "total_pages_discovered": 236,
     "pages_fetched_successfully": 237,
     "pages_failed": 0,
@@ -1430,7 +1430,7 @@
     "total_files": 236,
     "fetch_tool_version": "3.0"
   },
-  "last_updated": "2026-12-31T04:57:47.297991",
+  "last_updated": "2026-12-31T13:53:47.828798",
   "base_url": "https://raw.githubusercontent.com/mfreiwald/ccdocs/main/plugins/ccdocs/skills/docs/references/",
   "github_repository": "mfreiwald/ccdocs",
   "github_ref": "main",
